@@ -1,23 +1,23 @@
-# HTML, CSS & JS Basics
+# Fundamentos de HTML, CSS y JS
 
-A practice page built from scratch during a hands-on Domestika course, as a UX/UI designer learning to code to better communicate with development teams.
+Página de práctica construida desde cero durante un curso práctico de Domestika, como diseñador UX/UI que aprende a programar para comunicarse mejor con equipos de desarrollo.
 
-🔗 **[View live](https://garyalua.github.io/domestika-html-css-js-basics/)**
+🔗 **[Ver en vivo](https://garyalua.github.io/domestika-html-css-js-basics/)**
 
-## What it includes
+## Qué incluye
 
-- Semantic HTML
-- SCSS organized by component (nav, sections, modals) with global variables and responsive nesting
-- Vanilla JavaScript: responsive menu, hover microinteractions, and a code-preview modal
-- Built with Parcel
+- HTML semántico
+- SCSS organizado por componentes (navegación, secciones, modales) con variables globales y anidación responsive
+- JavaScript puro: menú responsive, microinteracciones al pasar el cursor y un modal para ver el código
+- Compilado con Parcel
 
-## Running it locally
+## Cómo ejecutarlo en tu computadora
 
 ```bash
 npm install
 npm run start
 ```
 
-## Author
+## Autor
 
 Edgar Aguirre — [LinkedIn](https://www.linkedin.com/in/edgar-aguirre-luarca)
